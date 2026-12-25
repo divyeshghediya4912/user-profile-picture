@@ -44,7 +44,7 @@ Profile pictures are set by administrators (users who can edit other users), for
 
 Like the plugin? Please consider [leaving a review](https://wordpress.org/support/plugin/users-profile-picture/reviews/#new-post). It helps other people find it.
 
-Built and maintained by [Divyesh Ghediya](https://divyeshghediya.dev/) – [read the case study](https://divyeshghediya.dev/portfolio/users-profile-picture/).
+Built and maintained by [Divyesh Ghediya](https://divyeshghediya.dev/) - [read the case study](https://divyeshghediya.dev/portfolio/users-profile-picture/).
 
 == Installation ==
 
