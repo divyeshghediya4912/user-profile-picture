@@ -3,9 +3,9 @@
 Contributors: dewtechnolab, dew491212
 Tags: profile picture, avatar, custom avatar, local avatar, user avatar
 Requires at least: 4.5
-Stable tag: 1.0.10
-Version: 1.0.10
-Tested up to: 7.1
+Stable tag: 1.1.0
+Version: 1.1.0
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -106,6 +106,14 @@ Ask in the [support forum](https://wordpress.org/support/plugin/users-profile-pi
 
 
 
+= 1.1.0 =
+
+* Added: Profile pictures from the Media Library are shown as a resized copy that fits the avatar (for example the 150x150 thumbnail for a 96px avatar) instead of the full-size upload, so pages with avatars load faster. High-resolution screens get a sharper copy when the Media Library has one.
+* Added: `get_avatar_url()` and the REST API `avatar_urls` return the resized copy for each requested size.
+* Tweak: Existing pictures switch automatically. Pictures from other sites, and images with no copy of the right size, are shown as before.
+* Dev: New functions `dew_pp_get_attachment_id()` and `dew_pp_get_picture_src()`. The stored picture URL (the `profilepicture` user meta) is unchanged.
+* Tested with WordPress 7.2.
+
 = 1.0.10 =
 
 * Fix: The profile picture is now also used by code that asks for the avatar URL instead of the image (`get_avatar_url()` and `get_avatar_data()`): the REST API `avatar_urls`, page builder author boxes and profile picture tags, GraphQL APIs and the block editor showed the Gravatar.
@@ -179,6 +187,10 @@ Ask in the [support forum](https://wordpress.org/support/plugin/users-profile-pi
 == Upgrade Notice ==
 
 
+
+= 1.1.0 =
+
+* Profile pictures from the Media Library now load as resized copies instead of the full-size upload, so pages load faster. Nothing to change: existing pictures switch automatically.
 
 = 1.0.10 =
 
