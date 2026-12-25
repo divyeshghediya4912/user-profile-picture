@@ -2,9 +2,9 @@
 
 Contributors: dewtechnolab, dew491212
 Tags: profile picture, avatar, custom avatar, local avatar, user avatar
-Requires at least: 4.5
-Stable tag: 1.1.0
-Version: 1.1.0
+Requires at least: 4.6
+Stable tag: 1.1.1
+Version: 1.1.1
 Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv3 or later
@@ -106,6 +106,11 @@ Ask in the [support forum](https://wordpress.org/support/plugin/users-profile-pi
 
 
 
+= 1.1.1 =
+
+* Fix: The plugin can now be translated on translate.wordpress.org.
+* Changed: Requires WordPress 4.6 or later (was 4.5).
+
 = 1.1.0 =
 
 * Added: Profile pictures from the Media Library are shown as a resized copy that fits the avatar (for example the 150x150 thumbnail for a 96px avatar) instead of the full-size upload, so pages with avatars load faster. High-resolution screens get a sharper copy when the Media Library has one.
@@ -187,6 +192,10 @@ Ask in the [support forum](https://wordpress.org/support/plugin/users-profile-pi
 == Upgrade Notice ==
 
 
+
+= 1.1.1 =
+
+* The plugin can now be translated on WordPress.org, and needs WordPress 4.6 or later. Profile pictures work exactly as before.
 
 = 1.1.0 =
 
