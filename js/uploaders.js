@@ -37,7 +37,7 @@ jQuery( document ).ready( function() {
                 current_element.attr( 'src', attachment.url ).show();
                 jQuery( '.dew-image-remove[data-id="' + textbox_id + '"]' ).show();
             } else {
-                alert( 'Please select a valid image file' );
+                alert( dewUploader.invalidImage );
                 return false;
             }
         }

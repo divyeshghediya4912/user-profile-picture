@@ -3,8 +3,8 @@
 Contributors: dewtechnolab, dew491212
 Tags: profile picture, avatar, custom avatar, local avatar, user avatar
 Requires at least: 4.6
-Stable tag: 1.1.1
-Version: 1.1.1
+Stable tag: 1.1.2
+Version: 1.1.2
 Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv3 or later
@@ -105,6 +105,10 @@ Ask in the [support forum](https://wordpress.org/support/plugin/users-profile-pi
 == Changelog ==
 
 
+
+= 1.1.2 =
+
+* Fix: The "Please select a valid image file" message in the media uploader can now be translated.
 
 = 1.1.1 =
 
