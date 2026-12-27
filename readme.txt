@@ -197,6 +197,10 @@ Ask in the [support forum](https://wordpress.org/support/plugin/users-profile-pi
 
 
 
+= 1.1.2 =
+
+* The "Please select a valid image file" message can now be translated. Profile pictures work exactly as before.
+
 = 1.1.1 =
 
 * The plugin can now be translated on WordPress.org, and needs WordPress 4.6 or later. Profile pictures work exactly as before.
